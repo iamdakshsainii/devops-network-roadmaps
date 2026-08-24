@@ -20,6 +20,10 @@ directly as markdown, outside the interactive site.
   cost optimization, architecture comparisons, and troubleshooting deep-dives.
 - **[`cheatsheets/`](./cheatsheets)** — quick command/config references for the same
   tools covered in the roadmaps.
+- **[`modules/`](./modules)** — full-depth curriculum text for each roadmap step,
+  organized by track.
+- **[`projects/`](./projects)** — hands-on, production-style build projects with
+  step-by-step instructions.
 
 ## Live, interactive version
 
